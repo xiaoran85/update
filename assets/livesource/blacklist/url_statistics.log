@@ -1,19 +1,19 @@
 # 完整检测统计日志
-# 生成时间: 20261214 19:17:11
-===== 检测开始: 20261214 16:45:57 =====
+# 生成时间: 20261221 10:55:46
+===== 检测开始: 20261221 08:19:29 =====
 处理远程URL: https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/full.txt
-远程订阅统计: 9846,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/full.txt
+远程订阅统计: 12467,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/full.txt
 处理远程URL: https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/result.txt
-远程订阅统计: 2803,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/result.txt
+远程订阅统计: 2875,https://raw.githubusercontent.com/xiaoran67/update/refs/heads/main/output/result.txt
 脚本目录: /home/runner/work/update/update/assets/livesource/blacklist
-本地black文件行数: 70266
-初始总行数（远程+本地）: 82915
-分解#后行数: 82984
-去$后行数: 82984
-去重后行数: 79838
+本地black文件行数: 71092
+初始总行数（远程+本地）: 86434
+分解#后行数: 86505
+去$后行数: 86505
+去重后行数: 83504
 并发线程数: 30
-检测结果: 成功8742条, 失败71092条
+检测结果: 成功10503条, 失败72998条
 结果文件保存: /home/runner/work/update/update/assets/livesource/blacklist/whitelist_auto.txt, /home/runner/work/update/update/assets/livesource/blacklist/whitelist_auto_tv.txt, /home/runner/work/update/update/assets/livesource/blacklist/blacklist_auto.txt
-历史记录保存: /home/runner/work/update/update/assets/livesource/blacklist/history/blacklist/20261214_19_17_11_whitelist_auto.txt, /home/runner/work/update/update/assets/livesource/blacklist/history/blacklist/20261214_19_17_11_blacklist_auto.txt
-执行时间: 151分13秒 (开始: 20261214_16_45_57, 结束: 20261214_19_17_11)
-故障主机统计保存: /home/runner/work/update/update/assets/livesource/blacklist/blackhost/20261214_19_17_11_blackhost_count.txt
+历史记录保存: /home/runner/work/update/update/assets/livesource/blacklist/history/blacklist/20261221_10_55_46_whitelist_auto.txt, /home/runner/work/update/update/assets/livesource/blacklist/history/blacklist/20261221_10_55_46_blacklist_auto.txt
+执行时间: 156分17秒 (开始: 20261221_08_19_29, 结束: 20261221_10_55_46)
+故障主机统计保存: /home/runner/work/update/update/assets/livesource/blacklist/blackhost/20261221_10_55_46_blackhost_count.txt
